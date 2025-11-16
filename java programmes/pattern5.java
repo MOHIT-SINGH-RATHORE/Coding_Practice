@@ -1,0 +1,18 @@
+//INVERTED HALF PYRAMID(rotated by 180 deg)
+public class pattern5 {
+    public static void main(String[] args) {
+        int n=4;
+        //outer loop
+        for(int i=n;i>=1;i--){
+            //inner loop
+            for(int j=1;j<=n;j++){
+                if(j>=i){
+                    System.out.print("*");
+                }else{
+                    System.out.print(" ");
+                }
+            }
+            System.out.println();
+        }
+    }
+}

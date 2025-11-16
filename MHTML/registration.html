@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration Form</title>
+</head>
+<body>
+
+<h1> Registration Form</h1>
+
+<form action="#" method="post">
+  <div>
+    <label for="name">Name of the Student:</label>
+    <input type="text" id="name" name="name" required><br>
+  </div>
+  <div>
+    <label for="register_number">Register Number:</label>
+    <input type="text" id="register_number" name="register_number" required><br>
+  </div>
+  <div>
+    <label for="semester">Semester:</label>
+    <select id="semester" name="semester" required><br>
+      <option value="">Select Semester</option>
+      <option value="1">1st Semester</option>
+      <option value="2">2nd Semester</option>
+      <option value="3">3rd Semester</option>
+      <option value="4">4th Semester</option>
+      <!-- Add more options as needed -->
+    </select>
+  </div>
+  <div>
+    <label>Gender:</label>
+    <input type="radio" id="male" name="gender" value="male" required>
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="female" required>
+    <label for="female">Female</label><br>
+  </div>
+  <div>
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="dob" required><br>
+  </div>
+  <div>
+    <label for="mobile">Mobile Number:</label>
+    <input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" required>
+    <small>Format: 1234567890</small><br>
+  </div>
+  <div>
+    <label for="email">Email ID:</label>
+    <input type="email" id="email" name="email" required><br>
+  </div>
+  <div>
+    <button type="submit">Submit</button>
+  </div>
+</form>
+
+</body>
+</html>
